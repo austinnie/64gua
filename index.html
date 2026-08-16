@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>六十四卦占卜工具</title>
+    <!-- 引入独立的样式文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🔮 六十四卦占卜</h1>
+
+    <!-- 占卜事项选择 -->
+    <div class="topic-group" id="topic-group"></div>
+
+    <!-- 三枚硬币展示 -->
+    <div class="coin-container">
+        <div class="coin" id="coin1">铜</div>
+        <div class="coin" id="coin2">钱</div>
+        <div class="coin" id="coin3">币</div>
+    </div>
+
+    <!-- 操作按钮 -->
+    <div class="action-area">
+        <button class="main" id="div-btn" onclick="startDivination()">开始占卜</button>
+        <button class="reset" onclick="resetApp()">重置</button>
+    </div>
+
+    <!-- 爻位显示 -->
+    <div class="yao-container" id="yao-container"></div>
+
+    <!-- 结果展示框 -->
+    <div id="result-box"></div>
+
+    <!-- 引入独立的逻辑和数据文件 -->
+    <script src="script.js"></script>
+</body>
+</html>

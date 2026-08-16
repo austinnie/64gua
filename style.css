@@ -1,0 +1,142 @@
+:root {
+    --primary: #b8860b;
+    --bg: #f5f0eb;
+}
+
+body {
+    font-family: 'KaiTi', 'STKaiti', serif;
+    background-color: var(--bg);
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary);
+}
+
+.topic-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.topic-btn {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 5px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.topic-btn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.coin-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+    perspective: 500px;
+}
+
+.coin {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffd700, #b8860b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #5a3e1b;
+    box-shadow: 2px 5px 10px rgba(0,0,0,0.3);
+    transition: transform 0.1s;
+}
+
+.coin.tossing {
+    animation: toss 0.1s infinite alternate;
+}
+
+@keyframes toss {
+    0% { transform: rotateY(0deg) translateY(0); }
+    100% { transform: rotateY(180deg) translateY(-20px); }
+}
+
+.yao-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    background: #fff8f0;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.yao-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+    font-size: 24px;
+    font-family: 'Courier New', monospace;
+}
+
+.yao-label {
+    width: 60px;
+    text-align: right;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+#result-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary);
+    line-height: 1.8;
+    display: none;
+    white-space: pre-wrap;
+}
+
+.action-area {
+    text-align: center;
+    margin: 20px 0;
+}
+
+button.main {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button.main:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+button.reset {
+    background: #888;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
